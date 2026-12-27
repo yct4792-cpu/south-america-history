@@ -8,8 +8,8 @@ r = lambda n: (src / n).read_text()
 html = r("template.html")
 for key, f in [("__GEO__", "geo.json"), ("__EVENTS__", "events.js"), ("__COUNTRIES__", "countries.js"), ("__PEOPLE__", "people.js"), ("__THEMES__", "themes.js"), ("__APP__", "app.js")]:
     html = html.replace(key, r(f).strip())
-if app != out: (out / "artifact.html").write_text(html)
 app = out / "app" if (out / "app").is_dir() else out  # repo layout: app files live at the root
+if app != out: (out / "artifact.html").write_text(html)
 
 geo = json.loads(r("geo.json"))
 NAMES = ["Argentina","Bolivia","Brazil","Chile","Colombia","Ecuador","French Guiana","Guyana","Paraguay","Peru","Suriname","Uruguay","Venezuela","Falkland Is."]
