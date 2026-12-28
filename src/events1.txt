@@ -1,0 +1,76 @@
+-13000||paleo|3|最早的人类抵达南美|People reach South America|人类经北美进入南美洲，沿海岸和内陆扩散。最早抵达的确切年代仍在争论中。|People moved from the north into South America along the coast and inland; exactly when is still debated.|美洲人类迁徙
+-12500||paleo|3|蒙特韦尔德营地|The Monte Verde camp|智利南部蒙特韦尔德保存了木构件、植物和兽皮，证明约一万四千年前已有人在此生活。|Wood, plants and hides preserved at Monte Verde in southern Chile show people living there about 14,000 years ago.|蒙特韦尔德
+-8000||paleo|5|安第斯开始驯化作物与羊驼|Farming and herding begin in the Andes|安第斯居民逐步驯化马铃薯、藜麦、大羊驼和羊驼，后来传向世界的许多作物从这里起步。|Andean people slowly domesticated potatoes, quinoa, llamas and alpacas, the start of crops later carried worldwide.|安第斯农业
+-5000||chinch|2|钦乔罗人工木乃伊|Chinchorro mummies|钦乔罗渔民用黏土和植物纤维重塑遗体，是世界上已知最早的人工木乃伊。|Chinchorro fishers rebuilt bodies with clay and fibre, the oldest known artificial mummies anywhere.|钦乔罗木乃伊
+-3800||valdivia|3|瓦尔迪维亚陶器|Valdivia pottery|厄瓜多尔海岸出现美洲最早的陶器之一和女性小陶像。|Some of the earliest pottery in the Americas, with small female figurines, appeared on Ecuador's coast.|瓦尔迪维亚文化
+-2600||caral|0|卡拉尔建起金字塔|Caral builds pyramids|秘鲁苏佩河谷的卡拉尔建起土石金字塔和下沉圆形广场，规模与同期旧大陆城市相当。|Caral in Peru's Supe valley raised platform pyramids and sunken plazas, on a scale with Old World cities of the time.|卡拉尔
+-900||chavin|2|查文神庙兴起|The rise of Chavín|查文德万塔尔成为朝圣中心，猛兽图像传遍安第斯。|Chavín de Huántar became a pilgrimage centre and its fierce animal imagery spread across the Andes.|查文文化
+-200||paracas|3|帕拉卡斯披风|Paracas mantles|帕拉卡斯墓葬中的刺绣披风色彩多达上百种，是古代纺织的杰作。|Embroidered mantles from Paracas tombs, with scores of colours, are masterpieces of ancient weaving.|帕拉卡斯文化
+200||nazca|2|纳斯卡地画|The Nazca Lines|纳斯卡人在荒漠上刻出蜂鸟、猴子和长直线，可能用于求雨和祭祀行走。|The Nazca drew hummingbirds, a monkey and long straight lines on the desert, probably for water rituals.|纳斯卡线条
+250||moche|3|西潘王下葬|The Lord of Sipán is buried|莫切贵族带着大量黄金饰品下葬，1987年发掘时完好无损。|A Moche lord was buried with rich gold ornaments; the tomb was found intact in 1987.|西潘王
+600||tiwanaku|2|蒂瓦纳库的全盛|Tiwanaku at its height|的的喀喀湖畔的城市以垄田养活数万人，太阳门矗立至今。|The lakeside city fed tens of thousands with raised fields; its Gateway of the Sun still stands.|蒂瓦纳库
+650||wari|0|瓦里扩张|Wari expands|瓦里在各地建行政中心和道路，是印加之前安第斯最大的政权之一。|Wari built administrative centres and roads, one of the largest Andean states before the Inca.|瓦里帝国
+900||chimu|0|奇穆建都昌昌|Chimor and Chan Chan|北岸奇穆王国以泥砖巨城昌昌为都，灌溉网络覆盖多个河谷。|The Chimú made the vast adobe city of Chan Chan their capital, with irrigation spanning several valleys.|昌昌
+1000||amazon|5|亚马孙人工黑土|Amazonian dark earth|亚马孙居民用炭和有机物改良土壤，支撑了稠密聚落。|Amazon peoples enriched soil with charcoal and waste, supporting dense settlements.|黑土 (亚马孙)
+1100||muisca|5|穆伊斯卡黄金与盐|Muisca gold and salt|高原酋邦以盐换取黄金和棉花，湖中献祭孕育“黄金国”传说。|Highland chiefdoms traded salt for gold and cotton; lake offerings fed the El Dorado legend.|穆伊斯卡
+1200||cusco|0|库斯科王国建立|The Cusco kingdom begins|按印加传说，曼科·卡帕克在库斯科立国，早期历史带有神话色彩。|Inca tradition says Manco Capac founded Cusco; the early story is part legend.|库斯科王国
+1438||inca|1|昌卡战争与帕查库特克即位|The Chanka war and Pachacuti|帕查库特克击败进攻库斯科的昌卡人，开启印加帝国扩张。|Pachacuti beat the Chanka attacking Cusco and began the imperial expansion.|帕查库特克
+1450||inca|3|建造马丘比丘|Machu Picchu is built|帕查库特克在山脊上兴建王室庄园马丘比丘，石工精密。|Pachacuti built the royal estate of Machu Picchu on a ridge, with superb stonework.|马丘比丘
+1470||inca|1|印加征服奇穆|The Inca conquer Chimor|印加军队控制奇穆的灌溉水源后迫使其投降，工匠迁往库斯科。|The Inca seized Chimor's water supply, forced surrender and moved its craftsmen to Cusco.|奇穆王国
+1494||brcol|6|《托德西利亚斯条约》|Treaty of Tordesillas|西班牙与葡萄牙划定分界线，为葡萄牙日后占有巴西提供依据。|Spain and Portugal drew a line that later gave Portugal its claim to Brazil.|托德西利亚斯条约
+1500||brcol|0|卡布拉尔抵达巴西|Cabral reaches Brazil|葡萄牙船队在去印度途中在巴西登陆，宣布归葡萄牙所有。|A Portuguese fleet bound for India landed in Brazil and claimed it for the crown.|佩德罗·卡布拉尔
+1520||capchl|5|麦哲伦穿越海峡|Magellan finds the strait|麦哲伦船队穿过南美南端海峡进入太平洋。|Magellan's fleet passed through the strait at the tip of South America into the Pacific.|麦哲伦海峡
+1527||inca|0|瘟疫与皇帝之死|Plague kills the emperor|天花等疫病先于西班牙人到达，瓦伊纳·卡帕克去世，引发继承危机。|Disease, probably smallpox, arrived ahead of the Spaniards and killed Huayna Capac, opening a succession crisis.|瓦伊纳·卡帕克
+1529|1532|inca|1|印加内战|The Inca civil war|瓦斯卡尔与阿塔瓦尔帕兄弟争位，帝国在西班牙人到来前元气大伤。|Huáscar and Atahualpa fought for the throne, badly weakening the empire just before the Spaniards came.|印加内战
+1532||inca|1|卡哈马卡伏击|The ambush at Cajamarca|皮萨罗率不到两百人在卡哈马卡俘虏阿塔瓦尔帕。|Pizarro, with fewer than 200 men, seized Atahualpa at Cajamarca.|卡哈马卡战役
+1533||inca|0|阿塔瓦尔帕被处死|Atahualpa is executed|阿塔瓦尔帕缴纳黄金赎金后仍被处死，西班牙人随后占领库斯科。|Atahualpa was executed despite a room full of gold; the Spaniards then took Cusco.|阿塔瓦尔帕
+1535||vperu|0|利马建城|Lima is founded|皮萨罗在海岸建立利马，成为西属南美的政治中心。|Pizarro founded Lima on the coast, the future capital of Spanish South America.|利马
+1536|1537|vilca|1|曼科起义围攻库斯科|Manco's siege of Cusco|曼科·印卡召集大军围城数月，失败后退守比尔卡班巴。|Manco Inca besieged Cusco for months; failing, he withdrew to Vilcabamba.|曼科·印卡
+1541||capchl|0|圣地亚哥建城|Santiago is founded|巴尔迪维亚在中央谷地建城，开始与马普切的长期战争。|Valdivia founded the city in the central valley, opening the long war with the Mapuche.|圣地亚哥 (智利)
+1541|1542|vperu|5|奥雷利亚纳顺亚马孙而下|Orellana descends the Amazon|欧洲人首次顺亚马孙河航行到大西洋，带回“女战士”传闻，河因此得名。|The first European voyage down the Amazon brought back tales of warrior women, which named the river.|奥雷利亚纳
+1542||vperu|0|《新法》与秘鲁总督区|New Laws and the viceroyalty|西班牙王室限制委托监护制，并设立秘鲁总督区。|The crown limited the encomienda system and created the Viceroyalty of Peru.|秘鲁总督区
+1545||vperu|5|波托西银矿发现|Silver at Potosí|波托西成为世界最大银矿之一，白银流向欧洲和明朝中国。|Potosí became one of the world's greatest silver mines, with silver flowing to Europe and Ming China.|波托西
+1549||brcol|0|巴西总督府设立|A government for Brazil|葡萄牙派总督在萨尔瓦多建立首府，耶稣会士同行。|Portugal set up a government-general at Salvador, with Jesuits arriving too.|托梅·德索萨
+1553||mapuche|1|图卡佩尔之战|The battle of Tucapel|劳塔罗率马普切人击败并处死总督巴尔迪维亚。|Led by Lautaro, the Mapuche defeated and killed Governor Valdivia.|劳塔罗
+1570||brcol|5|蔗糖与非洲奴隶|Sugar and enslaved Africans|巴西东北部蔗糖经济兴起，大量非洲人被贩运而来。|Sugar took hold in north-east Brazil on the labour of growing numbers of enslaved Africans.|大西洋奴隶贸易
+1572||vilca|0|末代印加君主被处死|The last Inca executed|西班牙攻占比尔卡班巴，图帕克·阿马鲁在库斯科被斩首。|Spain took Vilcabamba and beheaded Túpac Amaru in Cusco.|图帕克·阿马鲁
+1573||vperu|5|米塔劳役制度化|The mita is organised|托莱多总督规定原住民村社轮流向矿场提供劳力。|Viceroy Toledo required Indigenous communities to send workers to the mines in turns.|米塔制
+1605|1694|brcol|0|帕尔马雷斯逃奴共和国|The Palmares quilombo|逃亡奴隶在东北部山区建立多个村镇，抵抗近百年，领袖祖姆比1695年被杀。|Escaped slaves built villages in the hills and resisted for decades; their leader Zumbi was killed in 1695.|帕尔马雷斯
+1609|1767|brcol|2|耶稣会传教区|The Jesuit missions|耶稣会在巴拉圭等地建立瓜拉尼传教村，兼具教堂、工坊和防卫。|Jesuits ran mission towns for the Guaraní, with churches, workshops and militia.|耶稣会传教区
+1624|1654|brcol|1|荷兰占领巴西东北|Dutch Brazil|荷兰西印度公司夺取蔗糖产区，经营累西腓，最终被逐。|The Dutch West India Company seized the sugar lands and built up Recife before being expelled.|荷属巴西
+1641||mapuche|6|基林议和|The Parliament of Quillín|西班牙承认比奥比奥河为界，马普切自治获得正式认可。|Spain accepted the Biobío frontier, formally recognising Mapuche autonomy.|基林议会
+1667||dutchg|6|苏里南归荷兰|Suriname goes Dutch|《布雷达条约》确认荷兰保有苏里南（英国保有新阿姆斯特丹即纽约）。|The Treaty of Breda left Suriname with the Dutch, while England kept New York.|布雷达条约
+1695||brcol|5|米纳斯吉拉斯发现黄金|Gold in Minas Gerais|淘金热把人口和财富引向内陆，里约兴起。|A gold rush pulled people and wealth inland and lifted Rio.|巴西淘金热
+1717||ngran|0|新格拉纳达总督区设立|New Granada is created|西班牙在波哥大设立总督区，加强北部防务。|Spain set up a viceroyalty at Bogotá to guard the north.|新格拉纳达总督区
+1741||ngran|1|卡塔赫纳保卫战|The defence of Cartagena|西班牙守军在布拉斯·德莱索指挥下击退庞大的英国舰队。|Under Blas de Lezo the defenders threw back a huge British fleet.|卡塔赫纳战役
+1750||brcol|6|《马德里条约》|Treaty of Madrid|西葡按实际占有划界，巴西版图大体成形。|Spain and Portugal redrew the border by actual occupation, roughly shaping Brazil.|马德里条约 (1750年)
+1759||brcol|2|葡属领地驱逐耶稣会|Jesuits expelled from Portuguese lands|庞巴尔改革下耶稣会被逐，1767年西属领地跟进。|Pombal's reforms drove the Jesuits out; Spain followed in 1767.|庞巴尔改革
+1763||brcol|0|首府迁往里约|Capital moves to Rio|黄金与南部边防使里约取代萨尔瓦多成为首府。|Gold and the southern frontier made Rio replace Salvador as capital.|里约热内卢历史
+1776||rplata|0|拉普拉塔总督区设立|The Río de la Plata viceroyalty|布宜诺斯艾利斯成为新总督区首府，贸易兴旺。|Buenos Aires became capital of a new viceroyalty and boomed with trade.|拉普拉塔总督区
+1780|1781|vperu|1|图帕克·阿马鲁二世大起义|The great Andean rebellion|反对强制摊派和苛税的起义席卷安第斯，领袖在库斯科被肢解处死。|A revolt against forced sales and taxes swept the Andes; its leader was torn apart in Cusco.|图帕克·阿马鲁二世
+1781||ngran|1|公社起义|The Comunero revolt|新格拉纳达民众反对加税，进军波哥大，事后首领被镇压。|New Granada crowds marched on Bogotá against new taxes and were later crushed.|公社起义
+1789||brcol|0|米纳斯密谋|The Inconfidência Mineira|一批精英密谋独立失败，拔牙师蒂拉登特斯被处死，后成民族英雄。|An elite plot for independence failed; Tiradentes was hanged and became a national hero.|蒂拉登特斯
+1806|1807|rplata|1|击退英国入侵|The British invasions repelled|布宜诺斯艾利斯民兵两次打败英军，克里奥尔人信心大增。|Local militia twice beat the British, giving creoles new confidence.|英国入侵拉普拉塔
+1808||brcol|0|葡萄牙朝廷抵达巴西|The Portuguese court arrives|王室避拿破仑迁至里约，开放对友好国家的港口。|Fleeing Napoleon, the court moved to Rio and opened the ports.|葡萄牙王室迁往巴西
+1808||vperu|0|拿破仑入侵西班牙引发危机|Napoleon topples Spain's king|西班牙国王被扣押，美洲各地开始组建自治委员会。|With the king held captive, American cities began forming their own juntas.|半岛战争
+1810||arind|0|五月革命|The May Revolution|5月25日布宜诺斯艾利斯罢免总督，成立第一届执政委员会。|On 25 May Buenos Aires removed the viceroy and formed the First Junta.|五月革命
+1810||clind|0|智利第一届政府委员会|Chile's first junta|9月18日圣地亚哥成立自治政府，今天是智利国庆。|A self-governing junta formed on 18 September, now Chile's national day.|智利独立战争
+1810||grcol|0|波哥大7月20日起义|Bogotá rises|一次“借花瓶”风波引爆起义，哥伦比亚以此日为独立日。|A quarrel over a borrowed vase sparked the rising Colombia marks as independence day.|哥伦比亚独立
+1811||capven|0|委内瑞拉宣布独立|Venezuela declares independence|7月5日议会宣布独立，是南美首份独立宣言。|On 5 July congress declared independence, the first in South America.|委内瑞拉独立
+1811||francia|0|巴拉圭独立|Paraguay breaks away|亚松森军人和精英脱离西班牙，也拒绝服从布宜诺斯艾利斯。|Asunción broke with Spain and also refused to follow Buenos Aires.|巴拉圭独立
+1813||ve1|1|玻利瓦尔“决死战争”宣言|War to the death|玻利瓦尔宣告对西班牙人不留情面，战争极度残酷。|Bolívar proclaimed war to the death on Spaniards, a brutal turn.|决死战争
+1815||brk|0|巴西升格为王国|Brazil becomes a kingdom|巴西与葡萄牙、阿尔加维组成联合王国。|Brazil joined Portugal and the Algarves in a United Kingdom.|葡萄牙、巴西和阿尔加维联合王国
+1816||arind|0|图库曼独立宣言|Independence at Tucumán|拉普拉塔联合省正式宣布独立。|The United Provinces formally declared independence.|阿根廷独立宣言
+1817||clind|1|翻越安第斯与查卡布科之役|The Andes crossing and Chacabuco|圣马丁率军翻越高山进入智利，一战击败王党。|San Martín led his army over the Andes and routed the royalists in Chile.|查卡布科战役
+1818||clind|1|迈普之役与智利独立|Maipú secures Chile|迈普大胜确保智利独立。|The victory at Maipú made Chile's independence secure.|迈普战役
+1819||grcol|1|博亚卡之役|Boyacá|玻利瓦尔翻越高原突袭，解放新格拉纳达，大哥伦比亚随后成立。|Bolívar's surprise march freed New Granada, and Gran Colombia followed.|博亚卡战役
+1821||peind|0|秘鲁宣布独立|Peru declares independence|7月28日圣马丁在利马宣布独立，但王党仍控制高原。|San Martín proclaimed independence in Lima on 28 July, though royalists held the highlands.|秘鲁独立战争
+1821||ve1|1|卡拉博博之役|Carabobo|玻利瓦尔与派斯大胜，委内瑞拉基本解放。|Bolívar and Páez won decisively, freeing most of Venezuela.|卡拉博博战役
+1822||brk|0|巴西独立|Brazil's independence|9月7日佩德罗在伊皮兰加河畔喊出“不独立毋宁死”。|On 7 September Pedro cried “independence or death” by the Ipiranga.|巴西独立
+1822||peind|6|瓜亚基尔会晤|The Guayaquil meeting|玻利瓦尔与圣马丁密谈后，圣马丁退出舞台。|After a private talk with Bolívar, San Martín left the stage.|瓜亚基尔会晤
+1822||grcol|1|皮钦查之役|Pichincha|苏克雷在基多城外火山坡上获胜，解放厄瓜多尔。|Sucre won on the slopes above Quito, freeing Ecuador.|皮钦查战役
+1824||peind|1|阿亚库乔之役|Ayacucho|苏克雷击败总督军，西班牙在南美大陆的统治实际终结。|Sucre destroyed the viceroy's army, effectively ending Spanish rule on the mainland.|阿亚库乔战役
+1825||bo19|0|玻利维亚建国|Bolivia is born|上秘鲁宣布独立，以玻利瓦尔命名。|Upper Peru became independent and took Bolívar's name.|玻利维亚独立
+1825|1828|artigas|1|三十三人起义与乌拉圭独立|The Thirty-Three and Uruguay|起义引发阿根廷与巴西战争，1828年调停建立独立的乌拉圭。|The rising led to war between Argentina and Brazil; a 1828 peace made Uruguay independent.|三十三个东岸人
+1826||grcol|6|巴拿马大会|The Panama Congress|玻利瓦尔召集美洲国家会议，构想联盟，成果有限。|Bolívar's congress of American states dreamed of a league but achieved little.|巴拿马大会
+1830||grcol|0|大哥伦比亚解体|Gran Colombia breaks up|委内瑞拉和厄瓜多尔分离，玻利瓦尔同年去世。|Venezuela and Ecuador left, and Bolívar died the same year.|大哥伦比亚

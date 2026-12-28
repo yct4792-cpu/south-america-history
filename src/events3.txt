@@ -1,0 +1,39 @@
+2000||bodem|5|科恰班巴“水战”|The Cochabamba water war|供水私有化涨价引发起义，合同被废。|Price rises after water privatisation sparked a revolt that cancelled the contract.|科恰班巴水战
+2000||ecdem|5|厄瓜多尔美元化|Ecuador adopts the dollar|银行危机后放弃本国货币苏克雷。|After a banking crash the sucre was dropped.|厄瓜多尔美元化
+2001||ardem|5|阿根廷大危机|Argentina's collapse|存款冻结、暴动、违约，两周内五任总统。|Frozen deposits, riots and default; five presidents in two weeks.|阿根廷经济危机
+2002||chavez|0|委内瑞拉短暂政变|The 48-hour coup|查韦斯被扣两天后复职。|Chávez was held and restored within two days.|2002年委内瑞拉政变
+2003||brnew|0|卢拉就任|Lula takes office|工人党首次执政，推出家庭补助金。|The Workers' Party governed for the first time and launched Bolsa Família.|家庭补助金
+2004||uydem|5|南美进入大宗商品繁荣|The commodity boom|中国需求推高大豆、铜、铁矿石和石油价格，多国高增长、减贫。|Chinese demand lifted soy, copper, iron ore and oil, bringing growth and less poverty.|大宗商品超级周期
+2006||mas|0|莫拉莱斯就任与天然气国有化|Morales and Bolivian gas|首位原住民总统宣布油气国有化。|The first Indigenous president nationalised oil and gas.|埃沃·莫拉莱斯
+2007||brnew|5|巴西盐下层大油田|Brazil's pre-salt oil|深海盐层下发现巨量石油。|Huge oil reserves were found beneath a deep-sea salt layer.|盐下层石油
+2008||ecdem|0|厄瓜多尔宪法赋予自然权利|Rights of nature|世界首部在宪法中确认自然权利。|The first constitution anywhere to grant rights to nature.|自然权利
+2008||co91|6|哥厄委边境危机|The Andean border crisis|哥伦比亚越境打击游击队引发外交危机。|A Colombian raid across the border triggered a crisis.|2008年安第斯外交危机
+2010||cldem|3|智利33名矿工获救|The 33 miners|矿工被困69天后全部升井。|All came up after 69 days underground.|2010年科皮亚波矿难
+2011||brnew|0|罗塞夫就任|Brazil's first woman president|前游击队员、经济学家罗塞夫上任。|Dilma Rousseff, once a guerrilla, took office.|迪尔玛·罗塞夫
+2013||ardem|2|首位美洲教宗|The first pope from the Americas|阿根廷枢机贝尔格里奥当选教宗方济各。|Argentina's Cardinal Bergoglio became Pope Francis.|方济各
+2014|2021|brnew|0|洗车行动|Operation Car Wash|反腐调查波及多国政商要人，部分判决后被撤销。|A graft probe reached leaders across the region; some convictions were later annulled.|洗车行动
+2015||chavez|5|委内瑞拉经济崩溃与移民潮|Venezuela's collapse|油价暴跌与政策失误导致恶性通胀，数百万人离开。|Falling oil and bad policy brought hyperinflation; millions left.|委内瑞拉难民危机
+2016||co91|6|哥伦比亚和平协议|Colombia's peace accord|政府与FARC签署协议，公投首次否决后修订通过。|Government and FARC signed; a first version lost a referendum and was revised.|哥伦比亚和平进程
+2016||brnew|0|罗塞夫被弹劾|Rousseff is impeached|参议院以违规预算操作罢免总统。|The Senate removed her over budget manoeuvres.|弹劾迪尔玛·罗塞夫
+2018||brnew|3|巴西国家博物馆大火|Brazil's National Museum burns|两百年馆藏大量毁于火灾。|Much of a 200-year-old collection was destroyed.|巴西国家博物馆火灾
+2019||cldem|0|智利社会爆发|Chile's social outburst|地铁涨价引发大规模抗议，开启制宪进程。|A metro fare rise set off mass protests and a constitutional process.|2019年智利抗议
+2019||mas|0|玻利维亚选举危机|Bolivia's election crisis|选举争议后莫拉莱斯辞职出走。|After a disputed vote Morales resigned and left.|2019年玻利维亚政治危机
+2019||guyana|5|圭亚那开始产油|Guyana strikes oil|海上油田投产，经济增速全球前列。|Offshore production made it one of the fastest-growing economies.|圭亚那石油
+2020||pe21|0|秘鲁一周三总统|Three presidents in a week|国会罢免与抗议导致权力快速更迭。|Impeachment and protests caused rapid turnover.|2020年秘鲁政治危机
+2020||brnew|3|新冠疫情重创南美|The pandemic|南美是全球死亡率最高的地区之一。|South America had some of the world's highest death rates.|2019冠状病毒病南美洲疫情
+2021||pe21|0|卡斯蒂略当选|Castillo is elected|乡村教师出身的左翼总统上台，次年被捕。|A rural teacher won and was arrested the next year.|佩德罗·卡斯蒂略
+2022||ardem|3|阿根廷第三次夺世界杯|Argentina wins its third World Cup|梅西率队在卡塔尔夺冠。|Messi led the team to the title in Qatar.|2022年国际足联世界杯
+2022||co91|0|哥伦比亚首位左翼总统|Colombia turns left|佩特罗胜选。|Gustavo Petro won.|古斯塔沃·佩特罗
+2023||brnew|0|巴西国会山骚乱|The Brasília riots|博索纳罗支持者冲击国会、最高法院和总统府。|Bolsonaro supporters stormed Congress, the court and the palace.|2023年巴西国会袭击事件
+2023||ardem|0|米莱当选|Milei wins|自由意志派经济学家承诺“电锯”削支。|The libertarian economist promised to take a chainsaw to spending.|哈维尔·米莱
+2024||pe21|5|钱凯港启用|Chancay port opens|中资参与建设的深水港缩短对华航程。|The Chinese-backed deep-water port shortened the route to Asia.|钱凯港
+2024||chavez|0|委内瑞拉大选争议|Venezuela's disputed election|官方宣布马杜罗胜选，反对派公布计票单称己方大胜。|The authorities declared Maduro the winner; the opposition published tallies showing it had won.|2024年委内瑞拉总统选举
+2025||brnew|0|博索纳罗因政变阴谋被定罪|Bolsonaro convicted|最高法院判其长期徒刑。|The Supreme Court gave him a long prison sentence.|雅伊尔·博索纳罗
+2025||brnew|3|贝伦气候大会|COP30 in Belém|联合国气候大会首次在亚马孙举行。|The UN climate conference met in the Amazon for the first time.|2025年联合国气候变化大会
+2025||mas|0|玻利维亚政权轮替|Bolivia changes course|帕斯胜选，结束社会主义运动党近二十年执政。|Rodrigo Paz won, ending nearly twenty years of MAS rule.|罗德里戈·帕斯
+2026||chavez|1|美军抓走马杜罗|US forces seize Maduro|1月3日美军打击委内瑞拉并将马杜罗带往纽约受审，德尔西·罗德里格斯代行职权。|On 3 January US forces struck and flew Maduro to New York for trial; Delcy Rodríguez took over.|2026年美国对委内瑞拉的军事行动
+2026||cldem|0|卡斯特就任|Kast takes office|智利政治右转。|Chile turned to the right in March.|何塞·安东尼奥·卡斯特
+2026||pe21|0|藤森庆子就任秘鲁总统|Keiko Fujimori takes office|7月28日就职。|She was sworn in on 28 July.|藤森庆子
+2026||co91|0|哥伦比亚右翼重返|Colombia turns right|德拉埃斯普里埃利亚胜选，终止“全面和平”谈判。|De la Espriella won and ended the “total peace” talks.|阿韦拉多·德拉埃斯普里埃利亚
+2026||brnew|0|卢拉赢得第四任期|Lula wins a fourth term|10月大选连任。|He was re-elected in October.|2026年巴西大选
+2026||pydem|0|巴拉圭总统被弹劾罢免|Paraguay removes its president|乌埃诺银行倒闭引发弹劾，11月6日副总统阿利亚纳接任。|After a bank collapse Peña was removed on 6 November and Vice-President Alliana took over.|佩德罗·阿利亚纳

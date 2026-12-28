@@ -1,0 +1,45 @@
+蒙特韦尔德|Monte Verde|Monte Verde|蒙特港附近|Monte Verde|near Puerto Montt|智利|Chile|-73.20|-41.50|paleo|美洲最重要的早期人类遗址之一。|One of the key early human sites in the Americas.
+卡拉尔|Caral|Caral|苏佩河谷|Valle de Supe|Supe valley|秘鲁|Peru|-77.52|-10.89|caral|美洲已知最早的城市之一。|One of the earliest known cities in the Americas.
+查文德万塔尔|Chavín de Huántar|Chavín de Huántar|查文|Chavín|Chavín|秘鲁|Peru|-77.18|-9.59|chavin|高原朝圣中心。|A highland pilgrimage centre.
+卡瓦奇|Cahuachi|Cahuachi|纳斯卡|Nazca|Nazca|秘鲁|Peru|-75.12|-14.82|nazca|纳斯卡祭祀中心。|Nazca ceremonial centre.
+瓦卡德尔索尔|Moche|Huacas of Moche|特鲁希略|Trujillo|Trujillo|秘鲁|Peru|-78.99|-8.13|moche|莫切的太阳与月亮神庙。|The Moche temples of the Sun and Moon.
+蒂瓦纳库|Tiwanaku|Tiwanaku|蒂瓦纳库|Tiwanaku|Tiwanaku|玻利维亚|Bolivia|-68.67|-16.55|tiwanaku|太阳门所在地。|Home of the Gateway of the Sun.
+昌昌|Chan Chan|Chan Chan|特鲁希略近郊|Trujillo|near Trujillo|秘鲁|Peru|-79.07|-8.11|chimu|奇穆的泥砖都城。|The adobe capital of Chimor.
+巴卡塔|Bacatá|Bacatá|波哥大|Bogotá|Bogotá|哥伦比亚|Colombia|-74.07|4.71|muisca,ngran,grcol,co91|穆伊斯卡要地，后为首都。|A Muisca seat, later the capital.
+瓜塔维塔|Guatavita|Guatavita|瓜塔维塔湖|Laguna de Guatavita|Lake Guatavita|哥伦比亚|Colombia|-73.78|4.98|muisca|“黄金国”传说发源地。|Where the El Dorado legend began.
+库斯科|Qusqu|Cusco|库斯科|Cusco|Cusco|秘鲁|Peru|-71.97|-13.52|cusco,inca,vperu|印加帝国都城。|Capital of the Inca empire.
+马丘比丘|Machu Picchu|Machu Picchu|马丘比丘|Machu Picchu|Machu Picchu|秘鲁|Peru|-72.55|-13.16|inca|帕查库特克的王室庄园。|Pachacuti's royal estate.
+卡哈马卡|Kashamarka|Cajamarca|卡哈马卡|Cajamarca|Cajamarca|秘鲁|Peru|-78.51|-7.16|inca|阿塔瓦尔帕被俘处。|Where Atahualpa was captured.
+比尔卡班巴|Vilcabamba|Vilcabamba|埃斯皮里图潘帕|Espíritu Pampa|Espíritu Pampa|秘鲁|Peru|-73.30|-12.90|vilca|新印加政权最后据点。|The last Neo-Inca stronghold.
+诸王之城|Ciudad de los Reyes|City of the Kings|利马|Lima|Lima|秘鲁|Peru|-77.04|-12.05|vperu,peind,pe21|西属南美首府。|Capital of Spanish South America.
+帝国之城|Villa Imperial|Imperial Town|波托西|Potosí|Potosí|玻利维亚|Bolivia|-65.75|-19.59|vperu,bo19|供应世界白银的银山。|The silver mountain that fed the world.
+拉普拉塔城|Charcas / La Plata|La Plata|苏克雷|Sucre|Sucre|玻利维亚|Bolivia|-65.26|-19.04|vperu,bo19,mas|检审庭所在地，玻利维亚法定首都。|Seat of the Audiencia and legal capital.
+众圣湾萨尔瓦多|São Salvador da Bahia|Salvador|萨尔瓦多|Salvador|Salvador|巴西|Brazil|-38.51|-12.97|brcol|巴西首个首府。|Brazil's first capital.
+毛里茨城|Mauritsstad|Mauritsstad|累西腓|Recife|Recife|巴西|Brazil|-34.88|-8.06|brcol|荷属巴西中心。|Centre of Dutch Brazil.
+帕尔马雷斯|Palmares|Palmares|联合帕尔马雷斯|União dos Palmares|União dos Palmares|巴西|Brazil|-36.03|-9.16|brcol|逃奴共和国故地。|Site of the great quilombo.
+富镇|Vila Rica|Vila Rica|欧鲁普雷图|Ouro Preto|Ouro Preto|巴西|Brazil|-43.50|-20.39|brcol|淘金热中心。|Heart of the gold rush.
+里约热内卢宫廷|Corte|The Court|里约热内卢|Rio de Janeiro|Rio de Janeiro|巴西|Brazil|-43.17|-22.91|brk,bremp,brrep1|王室、帝国与旧共和国首都。|Capital of court, empire and first republic.
+皮拉蒂宁加|São Paulo de Piratininga|Piratininga|圣保罗|São Paulo|São Paulo|巴西|Brazil|-46.63|-23.55|brcol,brnew|探险队出发地，今最大城市。|Base of the bandeirantes, now the biggest city.
+新首都|Novacap|The new capital|巴西利亚|Brasília|Brasília|巴西|Brazil|-47.88|-15.79|br46,brmil,brnew|1960年启用的规划首都。|The planned capital opened in 1960.
+圣玛丽亚布宜诺斯艾利斯港|Puerto de Santa María del Buen Ayre|Buen Ayre|布宜诺斯艾利斯|Buenos Aires|Buenos Aires|阿根廷|Argentina|-58.38|-34.60|rplata,arind,ardem|拉普拉塔首府。|Capital on the River Plate.
+图库曼|San Miguel de Tucumán|Tucumán|图库曼|Tucumán|Tucumán|阿根廷|Argentina|-65.21|-26.82|arind|1816年宣布独立处。|Where independence was declared in 1816.
+马尔维纳斯|Islas Malvinas|Malvinas / Falklands|福克兰群岛|Falkland Islands|Falkland Islands|英国海外领土|British territory|-59.50|-51.75|arinst|阿根廷主张主权，1982年战场。|Claimed by Argentina; fought over in 1982.
+新埃斯特雷马杜拉圣地亚哥|Santiago del Nuevo Extremo|Santiago|圣地亚哥|Santiago|Santiago|智利|Chile|-70.67|-33.45|capchl,cldem|智利首都。|Chile's capital.
+拉帕努伊|Rapa Nui|Rapa Nui|复活节岛|Isla de Pascua|Easter Island|智利|Chile|-109.35|-27.12|clcons|摩艾石像之岛。|Island of the moai.
+伊基克|Iquique|Iquique|伊基克|Iquique|Iquique|智利|Chile|-70.15|-20.21|clcons,clparl|硝石港与海战地。|Nitrate port and naval battle.
+阿亚库乔原野|Pampa de la Quinua|Quinua plain|阿亚库乔|Ayacucho|Ayacucho|秘鲁|Peru|-74.13|-13.03|vperu,peind|1824年决战地。|Site of the decisive battle of 1824.
+钱凯|Chancay|Chancay|钱凯港|Puerto de Chancay|Chancay port|秘鲁|Peru|-77.27|-11.58|pe21|连接亚洲的新深水港。|A new deep-water port to Asia.
+博亚卡桥|Puente de Boyacá|Boyacá bridge|通哈附近|near Tunja|near Tunja|哥伦比亚|Colombia|-73.43|5.45|grcol|1819年决胜地。|Where New Granada was won.
+卡塔赫纳德印第亚斯|Cartagena de Indias|Cartagena|卡塔赫纳|Cartagena|Cartagena|哥伦比亚|Colombia|-75.51|10.42|ngran|财宝与奴隶港口要塞。|Fortress port of treasure and slaves.
+安戈斯图拉|Angostura|Angostura|玻利瓦尔城|Ciudad Bolívar|Ciudad Bolívar|委内瑞拉|Venezuela|-63.55|8.12|ve1|1819年大会召开地。|Site of the 1819 congress.
+圣地亚哥德莱昂|Santiago de León de Caracas|Santiago de León|加拉加斯|Caracas|Caracas|委内瑞拉|Venezuela|-66.90|10.49|capven,chavez|委内瑞拉首都。|Venezuela's capital.
+卡拉博博|Carabobo|Carabobo|瓦伦西亚附近|near Valencia|near Valencia|委内瑞拉|Venezuela|-68.13|10.02|ve1|1821年决战地。|Battlefield of 1821.
+基图|Quitu|Quito|基多|Quito|Quito|厄瓜多尔|Ecuador|-78.47|-0.18|inca,ec19,ecdem|印加北方要地与厄瓜多尔首都。|Northern Inca city and Ecuador's capital.
+瓜亚基尔|Guayaquil|Guayaquil|瓜亚基尔|Guayaquil|Guayaquil|厄瓜多尔|Ecuador|-79.90|-2.17|ec19|1822年两解放者会晤处。|Where the two liberators met.
+圣母升天城|Nuestra Señora de la Asunción|Asunción|亚松森|Asunción|Asunción|巴拉圭|Paraguay|-57.58|-25.28|francia,lopez,pydem|拉普拉塔早期基地。|An early base of the River Plate.
+圣伊格纳西奥传教区|San Ignacio Miní|San Ignacio Miní|圣伊格纳西奥|San Ignacio|San Ignacio|阿根廷|Argentina|-55.53|-27.26|brcol,guarani|瓜拉尼传教村遗址。|Ruins of a Guaraní mission.
+科洛尼亚|Colônia do Sacramento|Colônia|科洛尼亚|Colonia del Sacramento|Colonia|乌拉圭|Uruguay|-57.85|-34.47|rplata,artigas|葡西争夺的港口。|Port fought over by Portugal and Spain.
+圣费利佩—圣地亚哥要塞|San Felipe y Santiago|San Felipe y Santiago|蒙得维的亚|Montevideo|Montevideo|乌拉圭|Uruguay|-56.19|-34.90|artigas,uy19,uydem|乌拉圭首都。|Uruguay's capital.
+新阿姆斯特丹以西|Stabroek|Stabroek|乔治敦|Georgetown|Georgetown|圭亚那|Guyana|-58.16|6.80|britg,guyana|圭亚那首都。|Guyana's capital.
+泽兰迪亚堡|Fort Zeelandia|Fort Zeelandia|帕拉马里博|Paramaribo|Paramaribo|苏里南|Suriname|-55.17|5.83|dutchg,suriname|苏里南首都老城。|The old town of Suriname's capital.
+卡宴|Cayenne|Cayenne|卡宴|Cayenne|Cayenne|法属圭亚那|French Guiana|-52.33|4.92|guiana_f|法属圭亚那首府。|Capital of French Guiana.

@@ -1,0 +1,88 @@
+1833||clcons|0|智利1833年宪法|Chile's 1833 constitution|确立强总统中央集权制，沿用近百年。|A strong presidential, centralised system that lasted nearly a century.|智利1833年宪法
+1833||arind|6|英国占领福克兰群岛|Britain takes the Falklands|英国驱逐阿根廷官员，主权争议延续至今。|Britain removed Argentine officials; the dispute has never ended.|福克兰群岛主权争端
+1835|1845|bremp|1|法罗皮利亚战争|The Ragamuffin War|巴西南部大牧场主起兵建立共和国，十年后和解归顺。|Southern ranchers set up a republic and rejoined after ten years.|破衣汉战争
+1836|1839|bo19|1|秘鲁—玻利维亚邦联|The Peru–Bolivian Confederation|圣克鲁斯合并两国，智利出兵在云盖击败邦联。|Santa Cruz joined the two states; Chile broke the union at Yungay.|秘鲁-玻利维亚邦联
+1843|1851|uy19|1|蒙得维的亚大围城|The great siege of Montevideo|白党与罗萨斯联军长期围城，法英和意大利志愿军介入。|Blancos backed by Rosas besieged the city; France, Britain and Italian volunteers took part.|乌拉圭内战
+1850||bremp|0|巴西禁止奴隶贸易|Brazil ends the slave trade|在英国压力下通过法律，跨大西洋贩奴实际终止。|Under British pressure a law effectively ended the Atlantic trade to Brazil.|欧塞比奥·德凯罗斯法
+1852||arind|1|卡塞罗斯之战|The battle of Caseros|乌尔基萨联军击败罗萨斯，罗萨斯流亡英国。|Urquiza's coalition defeated Rosas, who fled to England.|卡塞罗斯战役
+1853||arind|0|阿根廷宪法|Argentina's constitution|确立联邦共和制，鼓励移民，至今仍是基础。|It set up a federal republic and welcomed migrants, and still forms the basis today.|阿根廷宪法
+1854||peind|0|秘鲁废奴与废人头税|Peru ends slavery and tribute|卡斯蒂利亚用鸟粪收入赔偿奴隶主，废除原住民贡赋。|Castilla used guano money to compensate owners and abolish the Indian tribute.|拉蒙·卡斯蒂利亚
+1859|1863|ve19|1|联邦战争|The Federal War|自由派联邦主义者与保守派血战，死亡以十万计。|Federalist Liberals fought Conservatives in a war that killed many thousands.|联邦战争 (委内瑞拉)
+1861|1875|ec19|0|加西亚·莫雷诺时代|García Moreno's rule|以天主教和强权建设道路学校，1875年遇刺。|He built roads and schools in a strict Catholic state and was assassinated in 1875.|加夫列尔·加西亚·莫雷诺
+1864|1870|lopez|1|三国同盟战争|The War of the Triple Alliance|巴拉圭对抗巴西、阿根廷和乌拉圭，国家几近毁灭。|Paraguay fought Brazil, Argentina and Uruguay and was nearly destroyed.|巴拉圭战争
+1866||lopez|1|图尤蒂之战|The battle of Tuyutí|拉丁美洲史上伤亡最惨重的会战之一，巴拉圭军遭重创。|One of the bloodiest battles in Latin American history, a disaster for Paraguay.|图尤蒂战役
+1869||arcons|3|阿根廷首次全国人口普查|Argentina's first census|萨米恩托任内普查显示约180万人，多数不识字。|Under Sarmiento it counted about 1.8 million people, most unable to read.|多明戈·萨米恩托
+1871||bremp|6|《自由胎儿法》|The Free Womb law|规定此后奴隶母亲所生子女为自由人。|Children born to enslaved mothers became free.|自由胎儿法
+1878|1885|arcons|1|“荒漠征服”|The Conquest of the Desert|阿根廷军队占领潘帕斯和巴塔哥尼亚，原住民遭杀害和强迫迁移。|The army seized the pampas and Patagonia, killing and deporting Indigenous people.|征服荒漠
+1879|1884|clcons|1|太平洋战争|The War of the Pacific|智利击败秘鲁和玻利维亚，夺得硝石产区。|Chile beat Peru and Bolivia and took the nitrate provinces.|太平洋战争 (1879年-1884年)
+1879||clcons|1|伊基克海战|The battle of Iquique|智利舰长普拉特跳帮战死，成为民族英雄。|Captain Prat died boarding the enemy ship and became Chile's hero.|伊基克海战
+1881||peind|1|智利军占领利马|Chile occupies Lima|利马被占近三年，国家图书馆遭洗劫。|Lima was occupied for nearly three years and its national library plundered.|利马战役
+1883||mapuche|1|阿劳卡尼亚“平定”完成|The occupation of Araucanía|智利军占领比亚里卡，马普切长期独立结束。|Chilean troops took Villarrica, ending centuries of Mapuche independence.|阿劳卡尼亚占领
+1888||bremp|0|《黄金法》废奴|The Golden Law|巴西成为美洲最后一个废除奴隶制的国家。|Brazil became the last country in the Americas to abolish slavery.|黄金法 (巴西)
+1888||clcons|0|智利兼并复活节岛|Chile annexes Easter Island|智利与岛民首领签约，复活节岛归属智利。|Chile signed with island chiefs and took Easter Island.|复活节岛
+1889||brrep1|0|巴西共和国成立|Brazil becomes a republic|军人政变废黜佩德罗二世。|A military coup deposed Pedro II.|宣告共和 (巴西)
+1891||clcons|1|智利内战|Chile's civil war|国会军击败总统巴尔马塞达，开启议会共和。|Congress's forces beat President Balmaceda, opening the parliamentary era.|1891年智利内战
+1895||eclib|0|厄瓜多尔自由革命|Ecuador's Liberal Revolution|阿尔法罗夺权，推行世俗化改革。|Alfaro took power and began secular reforms.|厄瓜多尔自由革命
+1896|1897|brrep1|1|卡努杜斯战争|The Canudos war|政府军四次出兵摧毁东北部宗教聚落，数万人丧生。|The army needed four campaigns to destroy a religious settlement, with tens of thousands dead.|卡努杜斯战争
+1899||bo19|1|联邦战争与迁政府|The Federal War|自由派取胜，政府移到拉巴斯。|The Liberals won and government moved to La Paz.|玻利维亚联邦战争
+1899|1902|coreg|1|千日战争|The Thousand Days' War|自由党与保守党内战，约十万人死亡。|Liberals and Conservatives fought a war that killed around 100,000.|千日战争
+1902|1903|ve19|6|列强封锁委内瑞拉|The blockade of Venezuela|英德意因欠债封锁海岸，引出“德拉戈主义”和罗斯福推论。|Britain, Germany and Italy blockaded the coast over debts, prompting the Drago Doctrine.|1902-1903年委内瑞拉危机
+1903||coreg|0|巴拿马脱离哥伦比亚|Panama breaks away|在美国支持下巴拿马独立，美国取得运河区。|With US backing Panama became independent and the US got the canal zone.|巴拿马独立
+1906||arcons|5|桑托斯-杜蒙特首飞|Santos-Dumont flies|巴西人桑托斯-杜蒙特在巴黎驾驶14-bis公开飞行。|The Brazilian flew his 14-bis before crowds in Paris.|阿尔贝托·桑托斯-杜蒙特
+1907||clparl|0|伊基克学校惨案|The Iquique school massacre|军队向罢工硝石工人及家属开枪，死亡人数众多。|Troops fired on striking nitrate workers and their families.|圣玛丽亚学校大屠杀
+1908||brrep1|3|第一艘日本移民船抵巴西|The first Japanese migrants|“笠户丸”抵达桑托斯港，开启日裔社群。|The Kasato Maru reached Santos, the start of the Japanese-Brazilian community.|笠户丸
+1911||perep|3|马丘比丘引起世界注意|Machu Picchu reaches the world|美国学者宾厄姆在当地人带领下考察马丘比丘。|Guided by locals, Hiram Bingham explored the site and made it famous.|海勒姆·宾厄姆
+1912||arrad|0|《萨恩斯·培尼亚法》|The Sáenz Peña law|男性秘密强制投票，打破寡头政治。|A secret and compulsory male vote broke oligarchic rule.|萨恩斯·培尼亚法
+1914||ve20|5|马拉开波油田时代开始|Oil at Maracaibo|委内瑞拉首批大油井投产，石油经济起步。|Venezuela's first big wells began producing.|委内瑞拉石油工业
+1918||arrad|3|科尔多瓦大学改革|The Córdoba university reform|学生运动要求大学自治，影响全拉美。|Students demanded university autonomy, an idea that spread across Latin America.|科尔多瓦大学改革
+1924|1927|brrep1|1|普列斯特斯纵队|The Prestes Column|青年军官率队行军约两万五千公里反抗寡头政治。|Young officers marched some 25,000 km against oligarchic rule.|普列斯特斯纵队
+1928||coreg|0|香蕉园屠杀|The banana massacre|军队向联合果品公司罢工工人开枪，后被马尔克斯写入小说。|Troops shot striking banana workers, later retold by García Márquez.|香蕉大屠杀
+1929||perep|6|塔克纳回归秘鲁|Tacna returns to Peru|秘智条约解决遗留问题，阿里卡归智利。|A treaty gave Tacna back to Peru and left Arica with Chile.|塔克纳-阿里卡争端
+1930||vargas|0|瓦加斯革命|The revolution of 1930|瓦加斯结束旧共和国。|Vargas ended the First Republic.|1930年巴西革命
+1930||arrad|0|阿根廷首次现代军事政变|Argentina's 1930 coup|军方推翻伊里戈延，开启反复干政。|The army removed Yrigoyen, opening a long cycle of coups.|1930年阿根廷政变
+1930||batlle|3|首届世界杯|The first World Cup|乌拉圭主办并夺冠。|Uruguay hosted and won it.|1930年国际足联世界杯
+1932|1935|py20|1|查科战争|The Chaco War|玻利维亚与巴拉圭为荒原开战，约九万人死亡，巴拉圭占优。|Bolivia and Paraguay fought over the Chaco; about 90,000 died and Paraguay came out ahead.|查科战争
+1937||vargas|0|“新国家”独裁|The Estado Novo|瓦加斯解散国会，颁布集权宪法。|Vargas closed Congress and imposed a centralist charter.|新国家体制
+1941||perep|1|秘鲁—厄瓜多尔战争|The Peru–Ecuador war|秘鲁取胜，1942年《里约议定书》划界。|Peru won, and the 1942 Rio Protocol set the border.|厄瓜多尔-秘鲁战争
+1943||arrad|0|军官团政变|The officers' coup|一批军官夺权，庇隆由此崛起。|Officers seized power and Perón rose through them.|1943年阿根廷政变
+1945||peron|0|10月17日群众集会|17 October 1945|工人涌上广场要求释放庇隆，庇隆主义诞生的标志日。|Workers filled the square to free Perón, the founding day of Peronism.|忠诚日
+1947||peron|0|阿根廷妇女获得选举权|Women win the vote in Argentina|在埃娃·庇隆推动下通过法律。|The law passed with Eva Perón's campaigning.|埃娃·庇隆
+1948||co20|0|盖坦遇刺与波哥大暴动|The Bogotazo|自由党领袖被刺，首都大乱，开启“暴力时期”。|The murder of a Liberal leader wrecked the capital and opened La Violencia.|波哥大事件
+1952||bonr|0|玻利维亚民族革命|Bolivia's National Revolution|矿工和民兵起义，普选、矿山国有化和土改随后实施。|Miners and militia rose; universal vote, mine nationalisation and land reform followed.|1952年玻利维亚革命
+1954||br46|0|瓦加斯自尽|Vargas takes his life|在军方压力下开枪自尽，留下遗书激起民愤。|Under military pressure he shot himself, leaving a letter that stirred the country.|热图利奥·瓦加斯
+1954||stroessner|0|斯特罗斯纳政变|Stroessner takes over|开启长达35年的独裁。|The start of 35 years of dictatorship.|阿尔弗雷多·斯特罗斯纳
+1955||arinst|0|庇隆被推翻|Perón is overthrown|海军炮击与军事起义迫使庇隆流亡。|Naval bombardment and revolt drove Perón into exile.|解放革命
+1958||ve58|0|委内瑞拉独裁者出逃|Pérez Jiménez flees|1月23日起义后民主恢复，两大党签订蓬托菲霍协定。|The 23 January rising restored democracy, with the Puntofijo pact.|蓬托菲霍协定
+1960||br46|0|巴西利亚启用|Brasília opens|按飞机形规划的新首都落成。|The new capital, laid out like an aircraft, was inaugurated.|巴西利亚
+1960||clpres|3|智利大地震|The great Chilean earthquake|9.5级，有仪器记录以来最强地震，引发跨太平洋海啸。|Magnitude 9.5, the strongest ever recorded, with a Pacific-wide tsunami.|1960年智利大地震
+1964||brmil|0|巴西军事政变|Brazil's 1964 coup|军方推翻古拉特，统治21年。|The army removed Goulart and ruled for 21 years.|1964年巴西政变
+1964||cofn|1|哥伦比亚游击队成立|Colombia's guerrillas form|FARC和ELN先后成立，冲突持续半个世纪。|FARC and ELN formed, starting half a century of conflict.|哥伦比亚革命武装力量
+1967||bonr|1|切·格瓦拉在玻利维亚遇害|Che Guevara is killed|游击行动失败后被俘处决。|His guerrilla campaign failed and he was captured and shot.|切·格瓦拉
+1968||pemil|0|贝拉斯科政变|Velasco's coup|军方左翼上台，次年土改。|Left-leaning officers took over and reformed landholding.|胡安·贝拉斯科·阿尔瓦拉多
+1970||clpres|0|阿连德当选|Allende is elected|首位经选举上台的马克思主义总统。|The first Marxist president chosen at the ballot box.|萨尔瓦多·阿连德
+1973||pinochet|0|智利9·11政变|The Chilean coup|军方轰炸总统府，阿连德身亡，皮诺切特掌权。|The armed forces bombed the palace; Allende died and Pinochet took power.|1973年智利政变
+1973||uymil|0|乌拉圭自我政变|Uruguay's self-coup|总统与军方解散国会。|The president and army dissolved Congress.|乌拉圭军事独裁
+1975||suriname|0|苏里南独立|Suriname's independence|11月25日脱离荷兰，大量居民移居荷兰。|Independence from the Netherlands on 25 November, with many leaving for Holland.|苏里南独立
+1975|1983|arinst|1|“秃鹰行动”|Operation Condor|多国军政府联手跨境追捕、杀害异见者。|Dictatorships cooperated to hunt down and kill opponents across borders.|秃鹰行动
+1976||arinst|0|阿根廷政变与“肮脏战争”|The 1976 coup and Dirty War|军政府秘密关押、杀害大批人。|The junta secretly held and killed large numbers of people.|肮脏战争
+1977||arinst|0|五月广场母亲|The Mothers of Plaza de Mayo|母亲们戴白头巾每周绕行追问子女下落。|Mothers in white headscarves marched weekly asking for their children.|五月广场母亲
+1978||guyana|2|琼斯镇惨案|Jonestown|美国邪教团体九百多人死亡。|More than 900 members of an American cult died.|琼斯镇
+1980||pedem|1|“光辉道路”起事|Shining Path rises|毛派组织发动内战，军方反击中也大量侵犯人权。|The Maoist group began a war; the army's response also brought grave abuses.|光辉道路
+1980||suriname|0|苏里南军事政变|The coup in Suriname|鲍特瑟领导的军人夺权。|Soldiers led by Bouterse seized power.|德西·鲍特瑟
+1981||ecdem|5|加拉帕戈斯与安第斯世界遗产热潮|Galápagos under protection|加拉帕戈斯1978年首批列入世界遗产后保护逐步加强。|After joining the first World Heritage list in 1978, the Galápagos gained stronger protection.|加拉帕戈斯群岛
+1982||arinst|1|马岛战争|The Falklands War|阿根廷占领福克兰群岛，74天后英国夺回，军政府垮台。|Argentina seized the islands; Britain retook them after 74 days and the junta fell.|福克兰战争
+1982||bodem|5|拉美债务危机波及南美|The debt crisis|墨西哥违约后各国陷入“失去的十年”。|After Mexico's default, the region entered a lost decade.|拉美债务危机
+1983||ardem|0|阿根廷恢复民主|Democracy returns to Argentina|阿方辛就任，开始审判军政府。|Alfonsín took office and moved to try the juntas.|劳尔·阿方辛
+1984||brmil|0|“直选总统”运动|Diretas Já|数百万巴西人上街要求直选总统。|Millions of Brazilians rallied for a direct presidential vote.|Diretas Já
+1985||brnew|0|巴西军政结束|Brazil's military rule ends|文官政府上台。|A civilian government took office.|巴西重新民主化
+1988||brnew|0|巴西1988年宪法|Brazil's 1988 constitution|确立广泛社会权利和原住民土地权。|It set wide social rights and Indigenous land rights.|巴西1988年宪法
+1988||pinochet|0|智利公投“不”|Chile votes No|多数选民否决皮诺切特连任。|A majority refused Pinochet another term.|1988年智利公民投票
+1988||brnew|1|奇科·门德斯遇害|Chico Mendes is murdered|保护雨林的割胶工人领袖被枪杀，引起全球关注。|The rubber tappers' leader who defended the forest was shot, drawing world attention.|奇科·门德斯
+1989||ve58|0|加拉加斯骚乱|The Caracazo|油价上涨引发暴动，军队镇压死亡数百至上千。|Riots over price rises were put down with hundreds or more dead.|加拉加斯事件
+1989||stroessner|0|斯特罗斯纳下台|Stroessner falls|女婿亲家罗德里格斯将军发动政变。|General Rodríguez, his relative by marriage, led a coup.|1989年巴拉圭政变
+1991||ardem|5|南方共同市场成立|Mercosur is founded|阿根廷、巴西、巴拉圭、乌拉圭签署《亚松森条约》。|Argentina, Brazil, Paraguay and Uruguay signed the Treaty of Asunción.|南方共同市场
+1992||pedem|0|藤森“自我政变”|Fujimori's self-coup|解散国会并接管司法，同年抓获光辉道路首领。|He shut Congress and took over the courts; the Shining Path leader was caught the same year.|阿尔韦托·藤森
+1992||ve58|0|查韦斯政变未遂|Chávez's failed coup|伞兵军官查韦斯起事失败，一夜成名。|The paratrooper failed but became famous overnight.|1992年委内瑞拉政变未遂事件
+1994||brnew|5|雷亚尔计划|The Real Plan|新货币终结恶性通胀。|A new currency ended hyperinflation.|雷亚尔计划
+1998||ecdem|6|厄秘边界最终和约|Peace between Ecuador and Peru|《巴西利亚协定》结束长期边界争端。|The Brasília accords closed the long border dispute.|厄瓜多尔-秘鲁和平协定
+1999||chavez|0|查韦斯就任与新宪法|Chávez and a new constitution|国名改为委内瑞拉玻利瓦尔共和国。|The country became the Bolivarian Republic of Venezuela.|乌戈·查韦斯

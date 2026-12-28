@@ -1,0 +1,38 @@
+-10000||中东|西亚农业起步|Farming begins in West Asia|西亚“新月沃地”开始种植小麦大麦、驯养羊群。|Wheat, barley and sheep were domesticated in the Fertile Crescent.
+-3100||北非|埃及统一|Egypt is unified|上下埃及统一，法老时代开始。|Upper and Lower Egypt were joined and the age of pharaohs began.
+-2560||北非|胡夫金字塔建成|The Great Pyramid|与卡拉尔文明大致同时。|Built at roughly the same time as Caral.
+-1600||东亚|商朝兴起|The Shang dynasty rises|中国进入有甲骨文的时代。|China entered the age of oracle-bone writing.
+-776||欧洲|首届古代奥运会|First ancient Olympics|传统纪年的希腊奥运会。|The traditional date of the Greek games.
+-221||东亚|秦统一中国|Qin unifies China|帕拉卡斯文化同期。|Around the time of Paracas.
+-27||欧洲|罗马帝国建立|The Roman Empire begins|奥古斯都开启帝制。|Augustus began imperial rule.
+618||东亚|唐朝建立|Tang China founded|蒂瓦纳库与瓦里鼎盛时期。|The age of Tiwanaku and Wari.
+800||欧洲|查理曼加冕|Charlemagne crowned|西欧重建帝国称号。|The imperial title returned to the west.
+1206||中亚|蒙古帝国建立|The Mongol Empire|同期库斯科王国兴起。|About when Cusco began.
+1271||东亚|元朝建立|The Yuan dynasty|忽必烈定国号。|Kublai Khan named his dynasty.
+1405||东亚|郑和下西洋|Zheng He's voyages|与印加扩张同一世纪。|The same century as the Inca expansion.
+1453||欧洲|君士坦丁堡陷落|Fall of Constantinople|推动欧洲寻找新航路。|It spurred Europe's search for new routes.
+1492||美洲|哥伦布抵达加勒比|Columbus reaches the Caribbean|欧洲与美洲持续接触开始。|Lasting contact between Europe and the Americas began.
+1521||美洲|阿兹特克都城陷落|Fall of Tenochtitlan|西班牙征服墨西哥，鼓舞南下。|The conquest of Mexico encouraged expeditions south.
+1571||东南亚|马尼拉大帆船贸易|The Manila galleons|美洲白银经马尼拉流入中国。|American silver flowed to China through Manila.
+1618||欧洲|三十年战争|The Thirty Years' War|西班牙靠美洲白银支撑战事。|Spain leaned on American silver.
+1644||东亚|清军入关|The Qing take Beijing|明清易代。|Ming gave way to Qing.
+1756||全球|七年战争|The Seven Years' War|英法全球争霸，促使西葡改革殖民地。|A global war that pushed Iberia to reform its colonies.
+1776||美洲|美国独立宣言|US independence|鼓舞南美独立思想。|It inspired South American patriots.
+1789||欧洲|法国大革命|The French Revolution|自由平等思想传入美洲。|Ideas of liberty and equality crossed the ocean.
+1804||美洲|海地独立|Haiti becomes independent|首个黑人共和国，曾援助玻利瓦尔。|The first Black republic, which later aided Bolívar.
+1823||美洲|门罗主义|The Monroe Doctrine|美国反对欧洲再干涉美洲。|The US warned Europe off the Americas.
+1840||东亚|鸦片战争|The First Opium War|此后华工大批出洋，包括赴秘鲁。|Chinese labourers soon sailed abroad, including to Peru.
+1861||美洲|美国内战|The US Civil War|影响棉花与奴隶制走向。|It shifted cotton and the future of slavery.
+1869||中东|苏伊士运河通航|The Suez Canal opens|改变全球航运。|It changed world shipping.
+1914||美洲|巴拿马运河通航|The Panama Canal opens|南美西岸贸易航线大变。|It transformed Pacific-coast trade.
+1914|1918|全球|第一次世界大战|The First World War|硝石需求先升后降。|Nitrate demand soared, then fell.
+1929||全球|大萧条|The Great Depression|出口价格崩溃，多国政变。|Export prices collapsed and governments fell.
+1939|1945|全球|第二次世界大战|The Second World War|巴西派兵意大利，多数国家最终加入盟国。|Brazil fought in Italy; most states joined the Allies.
+1949||东亚|中华人民共和国成立|The PRC is founded|半个世纪后成为南美最大贸易伙伴之一。|Half a century later it became a top partner.
+1959||美洲|古巴革命|The Cuban Revolution|激发游击运动与反共政变。|It inspired guerrillas and anti-communist coups.
+1962||美洲|古巴导弹危机|The Cuban missile crisis|冷战在美洲最危险时刻。|The most dangerous moment of the Cold War in the Americas.
+1973||中东|石油危机|The oil crisis|委内瑞拉、厄瓜多尔受益，进口国负债。|Oil exporters gained; importers borrowed.
+1991||欧洲|苏联解体|The Soviet Union ends|冷战结束，市场改革浪潮。|The Cold War ended amid market reforms.
+2001||东亚|中国加入世贸组织|China joins the WTO|带动南美大宗商品繁荣。|It drove South America's commodity boom.
+2008||全球|全球金融危机|Global financial crisis|南美受冲击较快复苏。|South America recovered fairly quickly.
+2020||全球|新冠大流行|COVID-19|全球公共卫生危机。|A worldwide health crisis.

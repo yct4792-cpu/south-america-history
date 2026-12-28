@@ -1,0 +1,57 @@
+1470|inca|4|米塔轮役与道路仓库制度|Mit'a labour and storehouses|各村社按户轮流为国家耕作、筑路和服役，仓库储粮赈灾，是印加治国的核心。|Households took turns farming, building and serving the state, while storehouses held food for need.||
+1494|brcol|3|《托德西利亚斯条约》|Treaty of Tordesillas|以佛得角以西370里格为线瓜分新发现土地，使葡萄牙得到巴西东部。|A line 370 leagues west of Cape Verde split new lands, giving Portugal eastern Brazil.||
+1542|vperu|2|《新法》|The New Laws|限制委托监护制和奴役原住民，在秘鲁引发殖民者叛乱，部分被撤回。|Curbed encomienda and Indigenous enslavement; settlers revolted in Peru and parts were withdrawn.||
+1573|vperu|0|托莱多总督条例|Toledo's ordinances|集中安置原住民村庄、规定贡赋与矿山轮役，塑造了此后两百年的殖民秩序。|Resettled people into towns and fixed tribute and mine labour, shaping two centuries of rule.|弗朗西斯科·德托莱多|Francisco de Toledo
+1680|vperu|0|《西印度法律汇编》|Laws of the Indies|汇编西班牙美洲的法令，涵盖行政、教会与原住民待遇。|A compilation of laws for Spanish America on government, church and Indigenous treatment.||
+1755|brcol|5|庞巴尔原住民自由法令|Pombal's Indian liberty laws|宣布巴西原住民为自由臣民，并限制传教士对村落的管理权。|Declared Indigenous Brazilians free subjects and curbed missionary control of villages.||
+1778|rplata|4|《自由贸易条例》|Free trade regulations|开放更多西班牙与美洲港口之间的贸易，布宜诺斯艾利斯受益。|Opened trade between more Spanish and American ports, helping Buenos Aires.||
+1811|capven|1|委内瑞拉1811年宪法|Venezuela's 1811 constitution|拉丁美洲最早的宪法之一，联邦制、权利宣言。|One of Latin America's first constitutions, federal and with a declaration of rights.||
+1813|arind|5|1813年大会“自由胎儿”法令|The 1813 Assembly's free womb|拉普拉塔联合省宣布奴隶子女生而自由，废除贵族头衔和酷刑。|Children of the enslaved were born free; titles and torture were abolished.||
+1821|grcol|1|库库塔宪法|Constitution of Cúcuta|大哥伦比亚的集权共和宪法。|The centralist charter of Gran Colombia.|西蒙·玻利瓦尔|Simón Bolívar
+1824|bremp|1|巴西帝国宪法|Imperial constitution of 1824|皇帝掌握“调节权”，沿用到1889年，是巴西寿命最长的宪法。|Gave the emperor a “moderating power” and lasted until 1889, Brazil's longest-lived charter.|佩德罗一世|Pedro I
+1826|bo19|1|玻利瓦尔宪法|Bolívar's constitution|为玻利维亚起草，设终身总统，争议很大。|Drafted for Bolivia with a president for life; much disputed.|西蒙·玻利瓦尔|Simón Bolívar
+1833|clcons|1|智利1833年宪法|Chile's 1833 constitution|强总统、有限选举权，带来长期稳定。|Strong president and limited vote; long stability.|何塞·华金·普列托|José Joaquín Prieto
+1851|co19|5|新格拉纳达废奴法|Abolition in New Granada|自1852年起奴隶全部获得自由，向主人赔偿。|All enslaved people were freed from 1852, with compensation to owners.|何塞·伊拉里奥·洛佩斯|José Hilario López
+1853|arind|1|阿根廷宪法|Argentine constitution|以阿尔韦迪思想为基础，联邦共和、欢迎移民。|Based on Alberdi's ideas: federal, republican, open to immigrants.|胡斯托·何塞·德乌尔基萨|Justo José de Urquiza
+1854|peind|5|秘鲁废奴令|Peru's abolition decree|废除黑人奴隶制和原住民人头税。|Ended Black slavery and the Indigenous head tax.|拉蒙·卡斯蒂利亚|Ramón Castilla
+1855|clcons|0|智利民法典|Chilean Civil Code|安德烈斯·贝略起草，被多国仿效。|Drafted by Andrés Bello and copied by several countries.|曼努埃尔·蒙特|Manuel Montt
+1863|ve19|1|委内瑞拉联邦宪法|Venezuela's federal constitution|联邦战争后确立联邦制和废除死刑。|Set up a federation after the Federal War and abolished the death penalty.||
+1871|bremp|5|里奥布朗库《自由胎儿法》|The Free Womb law|奴隶母亲此后所生子女获得自由（附服役条件）。|Children born to enslaved mothers became free, with service conditions.|伊莎贝尔公主|Princess Isabel
+1884|arcons|2|阿根廷1420号普及教育法|Law 1420 on schooling|初等教育免费、义务、世俗。|Primary schooling made free, compulsory and secular.|胡利奥·罗卡|Julio A. Roca
+1886|coreg|1|哥伦比亚1886年宪法|Colombia's 1886 constitution|中央集权、天主教地位突出，沿用到1991年。|Centralist and Catholic, in force until 1991.|拉斐尔·努涅斯|Rafael Núñez
+1888|bremp|5|《黄金法》|The Golden Law|无赔偿废除奴隶制，约70万人获自由。|Ended slavery without compensation; about 700,000 were freed.|伊莎贝尔公主|Princess Isabel
+1891|brrep1|1|巴西第一部共和宪法|First republican constitution|联邦制、总统制、政教分离。|Federal, presidential, church and state separated.||
+1902|ve19|3|德拉戈主义|Drago Doctrine|阿根廷外长主张不得用武力追讨主权债务。|Argentina's foreign minister held that debts could not be collected by force.||
+1912|arrad|2|《萨恩斯·培尼亚法》|Sáenz Peña law|男性秘密、强制投票与少数派代表。|Secret, compulsory male vote with minority seats.|罗克·萨恩斯·培尼亚|Roque Sáenz Peña
+1915|batlle|5|乌拉圭八小时工作制|Uruguay's eight-hour day|美洲最早的八小时法定工时之一。|One of the first legal eight-hour days in the Americas.|何塞·巴特列—奥多涅斯|José Batlle y Ordóñez
+1918|arrad|2|科尔多瓦大学宣言|Córdoba university manifesto|大学自治、学生参与治理。|University autonomy and student co-government.||
+1925|clpres|1|智利1925年宪法|Chile's 1925 constitution|政教分离，恢复强总统制。|Separated church and state and restored a strong presidency.|阿图罗·亚历山德里|Arturo Alessandri
+1929|perep|3|《利马条约》|Treaty of Lima|塔克纳归秘鲁、阿里卡归智利。|Tacna to Peru, Arica to Chile.|奥古斯托·莱吉亚|Augusto B. Leguía
+1942|perep|3|《里约议定书》|Rio Protocol|划定秘厄边界，厄瓜多尔长期质疑。|Set the Peru–Ecuador border, long questioned by Ecuador.||
+1943|vargas|2|《劳动法典汇编》（CLT）|Consolidation of Labour Laws|最低工资、工作时间和工会制度，至今仍是基础。|Minimum wage, hours and unions; still the basis today.|热图利奥·瓦加斯|Getúlio Vargas
+1947|peron|5|阿根廷女性选举权法|Women's suffrage law|女性获得全国选举与被选举权。|Women gained the national vote and the right to stand.|胡安·庇隆|Juan Perón
+1953|bonr|2|玻利维亚土地改革法|Bolivian agrarian reform|解除农奴式劳役，向农民分地。|Ended serf-like labour and gave land to peasants.|维克托·帕斯·埃斯登索罗|Víctor Paz Estenssoro
+1967|ve58|1|《特拉特洛尔科条约》区域无核化|Treaty of Tlatelolco|拉美宣布为无核武器区（在墨西哥签署）。|Made Latin America a nuclear-weapon-free zone (signed in Mexico).||
+1968|brmil|0|《第五号制度法令》|Institutional Act No. 5|关闭国会、取消人身保护令，开启最黑暗时期。|Shut Congress and suspended habeas corpus, opening the darkest years.|科斯塔·席尔瓦|Artur da Costa e Silva
+1969|pemil|2|秘鲁土地改革法|Peru's land reform|大庄园收归合作社，打破旧地主阶层。|Estates became cooperatives, breaking the old landowners.|胡安·贝拉斯科|Juan Velasco Alvarado
+1971|clpres|2|智利铜矿国有化修宪|Copper nationalisation|议会一致通过，把大铜矿收归国有。|Congress voted unanimously to take the great copper mines.|萨尔瓦多·阿连德|Salvador Allende
+1975|ve58|2|委内瑞拉石油国有化法|Oil nationalisation law|成立委内瑞拉石油公司（PDVSA）。|Created PDVSA from 1976.|卡洛斯·安德烈斯·佩雷斯|Carlos Andrés Pérez
+1978|amazon|3|《亚马孙合作条约》|Amazon Cooperation Treaty|八个亚马孙国家合作开发与保护流域。|Eight Amazon states agreed to cooperate on the basin.||
+1980|pinochet|1|智利1980年宪法|Chile's 1980 constitution|军政府制定，多次修订后沿用至今。|Written under the dictatorship and still in force after many reforms.|奥古斯托·皮诺切特|Augusto Pinochet
+1984|pinochet|3|智利—阿根廷《和平友好条约》|Treaty of Peace and Friendship|教廷调停，解决比格尔海峡争端，避免战争。|With Vatican mediation it settled the Beagle Channel dispute and avoided war.||
+1985|ardem|0|军政府审判|Trial of the Juntas|文官法院审判军政府头目，在拉美罕见。|A civilian court tried the junta chiefs, rare in Latin America.|劳尔·阿方辛|Raúl Alfonsín
+1988|brnew|1|巴西1988年宪法|Citizen Constitution|社会权利、公共医疗体系和原住民土地权。|Social rights, a public health system and Indigenous land rights.|若泽·萨尔内|José Sarney
+1991|ardem|3|《亚松森条约》（南共市）|Treaty of Asunción|建立共同市场。|Set up the common market.||
+1991|co91|1|哥伦比亚1991年宪法|1991 constitution|权利保护诉讼（tutela）与多元文化承认。|Introduced the tutela rights action and recognised diversity.|塞萨尔·加维里亚|César Gaviria
+1994|brnew|2|雷亚尔计划|Real Plan|货币改革终结恶性通胀。|Monetary reform ending hyperinflation.|费尔南多·恩里克·卡多佐|Fernando Henrique Cardoso
+1998|ecdem|3|厄秘《巴西利亚协定》|Brasília peace accords|划定最后一段边界。|Fixed the last stretch of the border.|哈米尔·马瓦德|Jamil Mahuad
+1999|chavez|1|玻利瓦尔宪法|Bolivarian constitution|设五权分立、公投罢免等。|Five branches of power and recall referendums.|乌戈·查韦斯|Hugo Chávez
+2003|brnew|5|家庭补助金|Bolsa Família|以子女上学和接种为条件发放现金。|Cash for families tied to schooling and vaccines.|路易斯·伊纳西奥·卢拉|Luiz Inácio Lula da Silva
+2006|mas|2|玻利维亚油气国有化法令|Bolivian gas nationalisation|国家取得油气控制权与更高分成。|The state took control of gas and a bigger share.|埃沃·莫拉莱斯|Evo Morales
+2006|brnew|5|玛丽亚·达佩尼亚法|Maria da Penha law|专门惩治家庭暴力。|A landmark law against domestic violence.||
+2008|ecdem|1|厄瓜多尔2008年宪法|Ecuador's 2008 constitution|确认自然权利和“美好生活”理念。|Recognised rights of nature and “good living”.|拉斐尔·科雷亚|Rafael Correa
+2009|mas|1|玻利维亚多民族国家宪法|Plurinational constitution|承认36种原住民语言为官方语言。|Made 36 Indigenous languages official.|埃沃·莫拉莱斯|Evo Morales
+2010|ardem|5|阿根廷同性婚姻法|Same-sex marriage law|拉美首个在全国承认同性婚姻的国家。|The first in Latin America to allow it nationwide.|克里斯蒂娜·费尔南德斯|Cristina Fernández de Kirchner
+2013|uydem|5|乌拉圭大麻合法化|Cannabis law|世界首个全面合法化大麻生产销售的国家。|The first country to legalise production and sale.|何塞·穆希卡|José Mujica
+2016|co91|3|哥伦比亚和平协议|Peace accord|游击队缴械、转型司法与农村改革。|Disarmament, transitional justice and rural reform.|胡安·曼努埃尔·桑托斯|Juan Manuel Santos
+2026|brnew|3|欧盟—南共市协定|EU–Mercosur agreement|2026年签署，5月起临时适用。|Signed in 2026 and applied provisionally from May.|路易斯·伊纳西奥·卢拉|Luiz Inácio Lula da Silva
